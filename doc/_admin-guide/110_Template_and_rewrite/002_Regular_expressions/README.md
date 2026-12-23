@@ -29,8 +29,8 @@ description: >-
     \\\\d expression matches the \\d string.
 
     **TIP:** If you use single quotes, you do not need to escape the
-    backslash, for example, `match(\"\\\\.\")` is equivalent to
-    `match(\'\\.\')`.
+    backslash, for example, `match("\\\\.")` is equivalent to
+    `match('\\.')`.
     {: .notice}
 
 - Enclosing alphanumeric strings between double-quotes
@@ -43,9 +43,9 @@ description: >-
 
     Only strings containing alphanumerical characters can be used
     without quotes or double quotes. If the string contains whitespace
-    or any special characters `(()\[\].\*?+\^$\|\\ or ;:\#)`, you must
+    or any special characters `()[].*?+^$|\` or `;:#`, you must
     use quotes or double quotes.<br>
-    When using the `;:\#` characters, you must use quotes or double
+    When using the `;:#` characters, you must use quotes or double
     quotes, but escaping them is not required.
 
     {: .notice--primary-end}
